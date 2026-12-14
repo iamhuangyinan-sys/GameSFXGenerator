@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.venv/
+.data/
+.env
+.env.*
+workspace.sqlite3*
+__pycache__/
+*.pyc
